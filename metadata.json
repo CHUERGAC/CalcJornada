@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de jornada anual",
+  "description": "Calculadora piloto de jornada anual, turnos, reducción nocturna, bajas y días L para trabajadores de hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
