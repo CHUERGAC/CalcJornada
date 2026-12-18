@@ -146,7 +146,7 @@ export default function App() {
             className="inline-flex w-[224px] sm:w-[258px] max-w-[calc(100vw-6.5rem)] flex-col items-stretch shrink-0"
           >
             <img
-              src="/CCOO-FSS.png"
+              src={`${import.meta.env.BASE_URL}CCOO-FSS.png`}
               alt="CCOO Federación de Sanidad y Sectores Sociosanitarios de Madrid"
               className="w-full h-auto object-contain block"
             />
@@ -220,7 +220,7 @@ export default function App() {
       {/* Encabezado exclusivo para impresión */}
       <div className="hidden print:block border-b border-slate-300 pb-3 mb-5">
         <img
-          src="/CCOO-FSS.png"
+          src={`${import.meta.env.BASE_URL}CCOO-FSS.png`}
           alt="CCOO Federación de Sanidad y Sectores Sociosanitarios de Madrid"
           className="w-[258px] h-auto object-contain mb-1.5"
         />

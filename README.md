@@ -78,4 +78,14 @@ Todas las constantes numéricas y de configuración están centralizadas en `src
 - **Desarrollo (puerto 3000):** `npm run dev`
 - **Compilación de producción:** `npm run build`
 - **Verificación de tipos TypeScript:** `npm run lint`
-- **Tests del motor de cálculo:** `npx tsx src/domain/jornadaCalculator.test.ts`
+- **Tests del motor de cálculo:** `npm test`
+
+---
+
+## 5. Despliegue en GitHub Pages
+
+El repositorio incluye el workflow `.github/workflows/deploy.yml` para compilar y publicar automáticamente la carpeta `dist/` en GitHub Pages al hacer push a `main`:
+
+1. En **Settings → Pages** del repositorio en GitHub, selecciona **Source: GitHub Actions**.
+2. Para usar un **dominio personalizado**, configúralo en **Settings → Pages → Custom domain** (o añade un archivo `public/CNAME` con tu dominio) y apunta los registros DNS (`CNAME` o `A`) a GitHub Pages.
+
